@@ -26,6 +26,7 @@ export type Database = {
           status: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           appointment_date: string
           appointment_time: string
@@ -66,6 +67,7 @@ export type Database = {
           title: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           body?: string | null
           id?: string
@@ -91,6 +93,7 @@ export type Database = {
           status: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           course_id: string
           created_at?: string
@@ -128,6 +131,7 @@ export type Database = {
           price_text: string | null
           title: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -163,6 +167,7 @@ export type Database = {
           title: string | null
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           bio?: string | null
           created_at?: string
@@ -203,6 +208,7 @@ export type Database = {
           qualifications: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           cover_letter?: string | null
           created_at?: string
@@ -239,6 +245,7 @@ export type Database = {
           id: string
           phone: string | null
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -267,6 +274,7 @@ export type Database = {
           sort_order: number
           title: string
         }
+        ComputedFields: never
         Insert: {
           available_days?: string[] | null
           category?: string
@@ -297,6 +305,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
